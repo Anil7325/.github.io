@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anil Ande · Backend & Cloud</title>
+  <meta name="description" content="Interactive portfolio of Anil Ande — Backend Software Engineer (Java/Node.js, AWS, CI/CD)."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anil Ande | Interactive Portfolio">
+  <meta property="og:description" content="Backend & cloud projects with filters, modal details, resume, and contact.">
+  <meta property="og:url" content="https://anil7325.github.io">
+  <meta property="og:image" content="og-image-anil.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0d10">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <header class="header container">
+    <a class="brand" href="#top">Anil</a>
+    <nav class="nav">
+      <a class="chip" href="#projects">Projects</a>
+      <a class="chip" href="#experience">Experience</a>
+      <a class="chip" href="#certs">Certifications</a>
+      <a class="chip" href="#contact">Contact</a>
+      <a class="chip primary" href="resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <h1>Hi, I’m <span class="accent">Anil Ande</span> 👋</h1>
+      <p class="lead">
+        Backend Software Engineer focused on reliable APIs and cloud-native systems. Java & Node.js on AWS with CI/CD, Docker, and solid testing.
+      </p>
+      <div class="quick">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <a class="btn ghost" href="mailto:Anilvirat7325@gmail.com">Email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/anil-ande-b7a9641ab" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="tel:+15626564851">Call</a>
+      </div>
+
+      <div class="chat">
+        <input id="chatInput" placeholder="Ask me about backend, cloud, CI/CD..." />
+        <button id="chatSend" aria-label="Send">➜</button>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <div class="filters" role="tablist">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="backend">Backend</button>
+          <button class="chip" data-filter="cloud">Cloud</button>
+          <button class="chip" data-filter="java">Java</button>
+        </div>
+      </div>
+      <div class="grid projects" id="projectGrid"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <h2>Experience</h2>
+      <article class="card">
+        <h3>Software Engineering Intern — Tech Innovations Inc. (Jun 2024 – Dec 2024)</h3>
+        <ul>
+          <li>Built scalable Node.js/Express services and documented REST APIs; improved modularity & performance.</li>
+          <li>Automated CI/CD with Jenkins & AWS CodePipeline, cutting release time ~50%.</li>
+          <li>Deployed cloud-native apps on AWS with 99.9% availability; added monitoring & alerts.</li>
+          <li>Improved quality via code reviews and tests, reducing bug rates ~20%.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Graduate Engineer Trainee (SAP Security) — HCL Technologies (Nov 2022 – Nov 2023)</h3>
+        <ul>
+          <li>Resolved 100+ SAP access issues across clients; implemented IAM automation to speed provisioning by ~40%.</li>
+          <li>Collaborated with NBCUniversal’s ECC monitoring team to boost uptime ~30%.</li>
+          <li>Implemented RBAC and internal audits to meet compliance standards.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>STEM Tutor — Compton Unified School District (Jul 2024 – Present)</h3>
+        <ul>
+          <li>Taught CS, math, and physics; created hands-on activities for 50+ students and mentored STEM pathways.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Java</li><li>Node.js</li><li>Express</li><li>Python</li><li>PostgreSQL</li><li>MongoDB</li>
+        <li>REST APIs</li><li>AWS</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li>
+        <li>Jenkins</li><li>GitHub Actions</li><li>JUnit</li>
+      </ul>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs" class="section container">
+      <h2>Certifications</h2>
+      <ul class="skills">
+        <li>AWS Solutions Architect – Associate</li>
+        <li>Certified Kubernetes Administrator (CKA)</li>
+        <li>Google IT Support: Computer Networking</li>
+        <li>SAP ABAP Security Essentials</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <div class="contact-card">
+        <p>Long Beach, CA · <a href="mailto:Anilvirat7325@gmail.com">Anilvirat7325@gmail.com</a> · <a href="tel:+15626564851">+1 (562) 656-4851</a></p>
+        <p><a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+           <a class="btn ghost" href="https://github.com/Anil7325" target="_blank" rel="noopener">GitHub</a>
+           <a class="btn ghost" href="https://www.linkedin.com/in/anil-ande-b7a9641ab" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><small>© <span id="year"></span> Anil Ande · Backend & Cloud</small></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

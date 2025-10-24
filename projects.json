@@ -1,0 +1,50 @@
+{
+  "projects": [
+    {
+      "title": "Smart Task API",
+      "description": "RESTful task management API with JWT auth, rate limiting, and CI/CD pipelines.",
+      "tags": [
+        "backend",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "code": "https://github.com/Anil7325/smart-task-api",
+      "demo": "#",
+      "filter": [
+        "backend"
+      ]
+    },
+    {
+      "title": "Cloud Image Service",
+      "description": "Serverless image pipeline using S3 + Lambda + API Gateway; signed URLs & monitoring.",
+      "tags": [
+        "cloud",
+        "AWS",
+        "S3",
+        "Lambda"
+      ],
+      "code": "https://github.com/Anil7325/cloud-image-service",
+      "demo": "#",
+      "filter": [
+        "cloud"
+      ]
+    },
+    {
+      "title": "CS Text Indexer",
+      "description": "Mini search index in Java using Jsoup & JUnit; parses and indexes Wikipedia content.",
+      "tags": [
+        "java",
+        "Java",
+        "JUnit",
+        "Jsoup"
+      ],
+      "code": "https://github.com/Anil7325",
+      "demo": "#",
+      "filter": [
+        "java"
+      ]
+    }
+  ]
+}
